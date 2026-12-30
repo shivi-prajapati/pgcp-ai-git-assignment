@@ -1,4 +1,4 @@
-LEARNING_RATE = 0.01
+LEARNING_RATE = 0.005
 EPOCHS = 10
 
 def train():
