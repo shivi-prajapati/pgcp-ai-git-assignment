@@ -10,3 +10,4 @@ F1_THRESHOLD = 0.85
 RANDOM_SEED = 42
 
 N_FOLDS = 5
+# production-ready
