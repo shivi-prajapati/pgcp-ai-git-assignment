@@ -6,3 +6,4 @@ def train():
 
 if __name__ == "__main__":
     train()
+F1_THRESHOLD = 0.85
