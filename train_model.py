@@ -1,5 +1,5 @@
 LEARNING_RATE = 0.005
-EPOCHS = 10
+EPOCHS = 25
 
 def train():
     print(f"Training with lr={LEARNING_RATE}, epochs={EPOCHS}")
